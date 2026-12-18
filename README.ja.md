@@ -1,6 +1,8 @@
 # MuseDive for Android
 
-[English](README.md)
+[한국어](README.md) · [English](README.en.md) · **日本語**
+
+> この非公式フォークでは、[元のプロジェクト](https://github.com/notef-neighbor/musedive-android)の日本語 README に言語切り替えリンクを追加しました。以下の APK は元のプロジェクトの配布版です。
 
 Muse に話しかけると、Muse が Android の電話を操作します。MuseDive は電話を自分の Muse にガジェット
 （「MuseDive Android」）として登録し、Muse の `phone.*` の指示をユーザー補助（アクセシビリティ）サービスで
